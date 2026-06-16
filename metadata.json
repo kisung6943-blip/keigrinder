@@ -1,0 +1,6 @@
+{
+  "name": "NHB 전동 깨그라인더 안내 가이드",
+  "description": "NHB 전동 깨그라인더 발송 전 필수 주의사항 및 올바른 세척/조립 안내 가이드입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
