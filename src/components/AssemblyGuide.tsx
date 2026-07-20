@@ -14,12 +14,12 @@ export default function AssemblyGuide({ onPassedAssembly, hasPassedAssembly }: A
     if (queryV) return queryV;
     
     try {
-      const stored = localStorage.getItem("nhb_youtube_id");
+      const stored = localStorage.getItem("nhb_youtube_id_v2");
       if (stored) return stored;
     } catch (e) {
       console.error(e);
     }
-    return "H8XSsTt3EeY"; // Set default video ID
+    return "HxMv2_1J84Q"; // Set default video ID
   });
 
   const [youtubeInput, setYoutubeInput] = useState(() => {
@@ -28,12 +28,12 @@ export default function AssemblyGuide({ onPassedAssembly, hasPassedAssembly }: A
     if (queryV) return `https://www.youtube.com/watch?v=${queryV}`;
 
     try {
-      const stored = localStorage.getItem("nhb_youtube_id");
+      const stored = localStorage.getItem("nhb_youtube_id_v2");
       if (stored) return `https://www.youtube.com/watch?v=${stored}`;
     } catch (e) {
       console.error(e);
     }
-    return "https://youtu.be/H8XSsTt3EeY";
+    return "https://www.youtube.com/watch?v=HxMv2_1J84Q";
   });
 
   // Show editor only if URL query parameter has ?edit=true or ?admin=true
@@ -58,7 +58,7 @@ export default function AssemblyGuide({ onPassedAssembly, hasPassedAssembly }: A
     
     setYoutubeId(id);
     try {
-      localStorage.setItem("nhb_youtube_id", id);
+      localStorage.setItem("nhb_youtube_id_v2", id);
     } catch (err) {
       console.error(err);
     }
